@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register page</title>
+</head>
+<body>
+    <header>
+         <nav>
+           <center>
+                <table border="1" cellpadding="10" cellspacing="2">
+                   <tr>
+                        <td><a href="index.html">Home</a></td>
+                        <td><a href="about.html">About</a></td>
+                        <td><a href="register.html">Register</a></td>
+                        <td><a href="contact.html">Contact</a></td>
+                        <td><a href="gallery.html">Gallery</a></td>
+                        <td><a href="media.html">Media</a></td>
+                        <td><a href="login.html">Login</a></td>
+                    </tr>
+                </table>
+          </center>
+          <hr>
+        </nav>
+        <center>
+    <h1>Register Page</h1>
+    <hr>
+    <h2>Please register to continue</h2>
+    <p>All the fields are required</p>
+    </center>
+    <hr>
+    </header>
+    <main>
+        <center>
+            <fieldset style="width: fit-content;margin: 0 auto;">
+                <legend>Register</legend>
+    <form>
+       <tr>
+        <label for="name">Name:</label>
+        <br>
+        <input type="text" placeholder="Enter your name" id=name="name">
+        <br><br>
+        <label for="email">Email:</label>
+        <br>
+        <input type="email" placeholder="Enter your email" id="email" name="email">
+        <br><br>
+        <label for="password">Password:</label>
+        <br>
+        <input type="password" placeholder="Enter your password" id="password" name="password">
+        <br><br>
+        
+        <p>Gender:</p>
+        <input type="radio" id="male" name="gender" value="male">
+        <label for="male">Male</label>
+        <input type="radio" id="female" name="gender" value="female">
+        <label for="female">Female</label>
+        <input type="radio" id="other" name="gender" value="other">
+        <label for="other">Other</label>
+        <br><br>
+
+        <p>Hobbies:</p>
+        <input type="checkbox" id="reading" name="hobbies" value="reading">
+        <label for="reading">Reading</label>
+        <input type="checkbox" id="writing" name="hobbies" value="writing">
+        <label for="writing">Writing</label>
+        <input type="checkbox" id="swimming" name="hobbies" value="swimming">
+        <label for="swimming">Swimming</label>
+        <br><br>
+        <label for="dob">Date of Birth:</label>
+        <br>
+        <input type="date" id="dob" name="dob">
+        <br><br>
+
+        <label for="city">Select your city:</label>
+        <br>
+        <select id="city" name="city">
+            <option value="Faisalabad">Faisalabad</option>
+            <option value="Lahore">Lahore</option>
+            <option value="Karachi">Karachi</option>
+        </select>
+        <br><br>
+       
+
+        <input type="submit" value="Register">
+         <input type="reset" value="Reset">
+        </tr>
+        </fieldset> 
+    </form>
+    </center>
+   
+    </main>
+    <footer>
+        <hr>
+        <center>
+        <p>Already have an account? <a href="login.html">Login here</a></p>
+        <hr>
+        <p>&copy; 2026 Your Company. All rights reserved.</p>
+         </center>
+    </footer>
+</body>
+</html>
